@@ -50,11 +50,13 @@
       },
       {
         "name": "start_bridge",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["host_execution"]
       },
       {
         "name": "stop_bridge",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["host_execution"]
       },
       {
         "name": "get_status",
@@ -62,7 +64,8 @@
       },
       {
         "name": "refresh_catalog",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["network_egress"]
       },
       {
         "name": "action_status",
@@ -70,15 +73,18 @@
       },
       {
         "name": "export_opencode",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["control_plane_write"]
       },
       {
         "name": "export_gateway_config",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["control_plane_write"]
       },
       {
         "name": "probe_model",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["network_egress"]
       },
       {
         "name": "get_summary",
@@ -86,7 +92,8 @@
       },
       {
         "name": "get_gateway_provider",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["secret_access"]
       },
       {
         "name": "get_model_view",
@@ -98,7 +105,8 @@
       },
       {
         "name": "export_secrets",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["secret_access", "host_execution"]
       }
     ],
     "ui": {
