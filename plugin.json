@@ -13,7 +13,7 @@
   "entry": {
     "module": "stitch_velly"
   },
-  "capabilities": [],
+  "capabilities": ["process.env"],
   "outputs": [],
   "signature": "",
   "description": {
